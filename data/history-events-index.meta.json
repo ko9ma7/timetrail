@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-16T11:52:15.560Z",
+  "generatedAt": "2026-11-23T13:16:54.677Z",
   "endpoint": "https://query.wikidata.org/sparql",
   "maxRecords": 45000,
-  "recordCount": 10165,
+  "recordCount": 9203,
   "stats": [
     {
       "qid": "Q13418847",
@@ -12,7 +12,7 @@
     {
       "qid": "Q178561",
       "label": "battle",
-      "rawRows": 3500
+      "rawRows": 2500
     },
     {
       "qid": "Q198",
@@ -32,12 +32,12 @@
     {
       "qid": "Q7944",
       "label": "earthquake",
-      "rawRows": 2611
+      "rawRows": 2613
     },
     {
       "qid": "Q839954",
       "label": "archaeological site",
-      "rawRows": 2594
+      "rawRows": 2598
     },
     {
       "qid": "Q23413",
